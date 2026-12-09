@@ -15,6 +15,7 @@ Curated [collection of remote working resources](https://github.com/lukasz-madon
 * [Github Jobs](https://jobs.github.com/positions)
 * [Unicorn Hunt](https://unicornhunt.io) *startups, mostly around London*
 * [Jobserve](http://www.jobserve.com/gb/en/Job-Search/)
+* [CareerBoom](https://careerboom.ai) *AI job search workspace with global job discovery, match scoring, ATS resume builder, and application tracker*
  
 ### Remote job sites
 * [Jobmote](http://jobmote.com)
